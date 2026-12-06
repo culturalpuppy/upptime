@@ -4,43 +4,43 @@ repo: upptime # The name of this repository
 
 sites:
   - name: Microsoft
-  slug: node-MS
+    slug: node-MS
     url: https://microsoft.com
   - name: Google
-  slug: node-GO
+    slug: node-GO
     url: https://www.google.com
   - name: NASA
-  slug: node-NA
+    slug: node-NA
     url: https://nasa.gov
   - name: Front Page
-  slug: node-A1
+    slug: node-A1
     url: $TARGET_URL_1
   - name: DNS
-  slug: node-A2
+    slug: node-A2
     url: $TARGET_URL_2
   - name: J1
-  slug: node-J1
+    slug: node-J1
     url: $TARGET_URL_3
-      - name: J2
-      slug: node-J2
+   - name: J2
+    slug: node-J2
     url: $TARGET_URL_4
-      - name: J3
-      slug: node-J3
+   - name: J3
+    slug: node-J3
     url: $TARGET_URL_5
-      - name: J4
-      slug: node-J4
+   - name: J4
+     slug: node-J4
     url: $TARGET_URL_6
-      - name: J5
+   - name: J5
       slug: node-J5
     url: $TARGET_URL_7
-      - name: COM Frontend
+   - name: COM Frontend
       slug: node-C1
     url: $TARGET_URL_8
-          - name: COM Backend
-          slug: node-C2
+   - name: COM Backend
+      slug: node-C2
     url: $TARGET_URL_9
-          - name: COM Reserve
-          slug: node-C3
+   - name: COM Reserve
+      slug: node-C3
     url: $TARGET_URL_10
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
