@@ -11,6 +11,7 @@ sites:
     - 201
     - 404
     - 403
+    - 500
     url: https://www.microsoft.com
   - name: Google
     slug: node-GO
