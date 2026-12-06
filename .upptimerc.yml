@@ -6,9 +6,9 @@ sites:
   - name: Microsoft
     slug: node-MS
     expectedStatusCodes:
-  - 200
-  - 201
-  - 404
+    - 200
+    - 201
+    - 404
     url: https://www.microsoft.com
   - name: Google
     slug: node-GO
@@ -22,9 +22,9 @@ sites:
   - name: Webex
     slug: node-WX
     expectedStatusCodes:
-  - 200
-  - 201
-  - 404
+    - 200
+    - 201
+    - 404
     url: https://client-jp.bcld.webex.com
   - name: Teams
     slug: node-TS
