@@ -28,19 +28,19 @@ sites:
     slug: node-J3
     url: $TARGET_URL_5
   - name: J4
-     slug: node-J4
+    slug: node-J4
     url: $TARGET_URL_6
   - name: J5
-      slug: node-J5
+    slug: node-J5
     url: $TARGET_URL_7
   - name: COM Frontend
-      slug: node-C1
+    slug: node-C1
     url: $TARGET_URL_8
   - name: COM Backend
-      slug: node-C2
+    slug: node-C2
     url: $TARGET_URL_9
   - name: COM Reserve
-      slug: node-C3
+    slug: node-C3
     url: $TARGET_URL_10
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
