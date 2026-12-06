@@ -21,25 +21,25 @@ sites:
   - name: J1
     slug: node-J1
     url: $TARGET_URL_3
-   - name: J2
+  - name: J2
     slug: node-J2
     url: $TARGET_URL_4
-   - name: J3
+  - name: J3
     slug: node-J3
     url: $TARGET_URL_5
-   - name: J4
+  - name: J4
      slug: node-J4
     url: $TARGET_URL_6
-   - name: J5
+  - name: J5
       slug: node-J5
     url: $TARGET_URL_7
-   - name: COM Frontend
+  - name: COM Frontend
       slug: node-C1
     url: $TARGET_URL_8
-   - name: COM Backend
+  - name: COM Backend
       slug: node-C2
     url: $TARGET_URL_9
-   - name: COM Reserve
+  - name: COM Reserve
       slug: node-C3
     url: $TARGET_URL_10
 status-website:
