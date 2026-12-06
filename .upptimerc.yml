@@ -4,14 +4,44 @@ repo: upptime # The name of this repository
 
 sites:
   - name: Microsoft
-    url: https://www.microsoft.com
+  slug: node-MS
+    url: https://microsoft.com
   - name: Google
+  slug: node-GO
     url: https://www.google.com
   - name: NASA
+  slug: node-NA
     url: https://nasa.gov
-  - name: Secret Site
-    url: $SECRET_SITE
-
+  - name: Front Page
+  slug: node-A1
+    url: $TARGET_URL_1
+  - name: DNS
+  slug: node-A2
+    url: $TARGET_URL_2
+  - name: J1
+  slug: node-J1
+    url: $TARGET_URL_3
+      - name: J2
+      slug: node-J2
+    url: $TARGET_URL_4
+      - name: J3
+      slug: node-J3
+    url: $TARGET_URL_5
+      - name: J4
+      slug: node-J4
+    url: $TARGET_URL_6
+      - name: J5
+      slug: node-J5
+    url: $TARGET_URL_7
+      - name: COM Frontend
+      slug: node-C1
+    url: $TARGET_URL_8
+          - name: COM Backend
+          slug: node-C2
+    url: $TARGET_URL_9
+          - name: COM Reserve
+          slug: node-C3
+    url: $TARGET_URL_10
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
@@ -19,13 +49,13 @@ status-website:
    baseUrl: /upptime
   logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
   name: Upptime
-  introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
+  #introTitle: "**Upptime** is the open-source uptime monitor and status page, powered entirely by GitHub."
   #introMessage: This is a sample status page which uses **real-time** data from our [GitHub repository](https://github.com/upptime/upptime). No server required — just GitHub Actions, Issues, and Pages. [**Get your own for free**](https://github.com/upptime/upptime)
   navbar:
     - title: Status
       href: /
-    - title: GitHub
-      href: https://github.com/$OWNER/$REPO
+  #  - title: GitHub
+  #   href: https://github.com/$OWNER/$REPO
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
