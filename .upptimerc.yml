@@ -10,7 +10,7 @@ sites:
     - 200
     - 201
     - 404
-    - 417
+    - 403
     url: https://www.microsoft.com
   - name: Google
     slug: node-GO
@@ -27,7 +27,7 @@ sites:
     - 200
     - 201
     - 404
-    url: https://client-jp.bcld.webex.com
+    url: https://www.webex.com
   - name: Teams
     slug: node-TS
     url: https://teams.cloud.microsoft
@@ -38,7 +38,7 @@ sites:
     - 200
     - 201
     - 404
-    - 417
+    - 411
     url: https://outlook.live.com
   - name: Cloudflare
     slug: node-C
