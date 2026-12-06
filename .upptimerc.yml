@@ -5,7 +5,7 @@ repo: upptime # The name of this repository
 sites:
   - name: Microsoft
     slug: node-MS
-    check: "tcp-ping"
+    check: "tcp"
     url: https://microsoft.com
   - name: Google
     slug: node-GO
@@ -18,20 +18,16 @@ sites:
     url: $TARGET_URL_1
   - name: DNS
     slug: node-A2
-    check: "tcp"
     ipv6: true
     url: $TARGET_URL_2
   - name: J1
     slug: node-J1
-    check: "tcp"
     url: $TARGET_URL_3
   - name: J2
     slug: node-J2
-    check: "tcp"
     url: $TARGET_URL_4
   - name: J3
     slug: node-J3
-    check: "tcp"
     url: $TARGET_URL_5
   - name: J4
     slug: node-J4
@@ -43,15 +39,12 @@ sites:
     url: $TARGET_URL_7
   - name: COM Frontend
     slug: node-C1
-    check: "tcp"
     url: $TARGET_URL_8
   - name: COM Backend
     slug: node-C2
-    check: "tcp-ping"
     url: $TARGET_URL_9
   - name: COM Reserve
     slug: node-C3
-    check: "tcp"
     url: $TARGET_URL_10
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
