@@ -5,10 +5,12 @@ repo: upptime # The name of this repository
 sites:
   - name: Microsoft
     slug: node-MS
+    method: POST
     expectedStatusCodes:
     - 200
     - 201
     - 404
+    - 417
     url: https://www.microsoft.com
   - name: Google
     slug: node-GO
@@ -31,6 +33,12 @@ sites:
     url: https://teams.cloud.microsoft
   - name: Outlook
     slug: node-OL
+    method: POST
+    expectedStatusCodes:
+    - 200
+    - 201
+    - 404
+    - 417
     url: https://outlook.live.com
   - name: Cloudflare
     slug: node-C
@@ -75,10 +83,12 @@ sites:
     url: $TARGET_URL_12
   - name: Support (J)
     slug: node-S1
+    method: POST
     expectedStatusCodes:
     - 200
     - 201
     - 404
+    - 417
     url: $TARGET_URL_13
   - name: Comlaude
     slug: node-CL
