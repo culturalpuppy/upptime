@@ -1,7 +1,7 @@
-url: https://client-jp.bcld.webex.com
+url: https://www.webex.com
 status: down
-code: 0
-responseTime: 0
-lastUpdated: 2026-12-06T12:15:38.311Z
+code: 403
+responseTime: 20
+lastUpdated: 2026-12-06T12:19:59.070Z
 startTime: 2026-12-06T03:36:08.606Z
 generator: Upptime <https://github.com/upptime/upptime>
