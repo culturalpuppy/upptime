@@ -5,6 +5,7 @@ repo: upptime # The name of this repository
 sites:
   - name: Microsoft
     slug: node-MS
+    check: "tcp-ping"
     url: https://www.microsoft.com
   - name: Google
     slug: node-GO
@@ -32,6 +33,7 @@ sites:
     url: $TARGET_URL_1
   - name: DNS
     slug: node-A2
+    check: "tcp-ping"
     url: $TARGET_URL_2
   - name: J1
     slug: node-J1
@@ -62,6 +64,8 @@ sites:
     url: $TARGET_URL_11
   - name: TLD DNS
     slug: node-D2
+    check: "tcp-ping"
+    port: 53
     url: $TARGET_URL_12
   - name: Support (J)
     slug: node-S1
