@@ -5,7 +5,7 @@ repo: upptime # The name of this repository
 sites:
   - name: Microsoft
     slug: node-MS
-    url: https://microsoft.com
+    url: https://www.microsoft.com
   - name: Google
     slug: node-GO
     url: https://www.google.com
@@ -17,7 +17,7 @@ sites:
     url: https://facebook.com
   - name: Webex
     slug: node-WX
-    url: https://client-jp.bcld.webex.com
+    url: https://www.webex.com
   - name: Teams
     slug: node-TS
     url: https://teams.cloud.microsoft
@@ -32,7 +32,6 @@ sites:
     url: $TARGET_URL_1
   - name: DNS
     slug: node-A2
-    ipv6: true
     url: $TARGET_URL_2
   - name: J1
     slug: node-J1
@@ -69,19 +68,22 @@ sites:
     url: $TARGET_URL_13
   - name: Comlaude
     slug: node-CL
-    url: www.comlaude.com
+    url: https://www.comlaude.com
   - name: ICANN
     slug: node-IC
-    url: www.icann.org
+    url: https://www.icann.org
   - name: APNIC
     slug: node-AP
-    url: www.apnic.net
+    url: https://www.apnic.net
+  - name: CHT
+    slug: node-CH
+    url: https://dnmgt.hinet.net
   - name: FET
     slug: node-FE
-    url: mm.fetnet.net
+    url: https://mm.fetnet.net
   - name: GSM
     slug: node-TM
-    url: www.taiwanmobile.com
+    url: https://www.taiwanmobile.com
   - name: IMC
     slug: node-IMC
     url: $TARGET_URL_14
