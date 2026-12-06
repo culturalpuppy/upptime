@@ -70,19 +70,19 @@ sites:
   - name: Comlaude
     slug: node-CL
     url: www.comlaude.com
- - name: ICANN
+  - name: ICANN
     slug: node-IC
     url: www.icann.org
- - name: APNIC
+  - name: APNIC
     slug: node-AP
     url: www.apnic.net
- - name: FET
+  - name: FET
     slug: node-FE
     url: mm.fetnet.net
- - name: GSM
+  - name: GSM
     slug: node-TM
     url: www.taiwanmobile.com
- - name: IMC
+  - name: IMC
     slug: node-IMC
     url: $TARGET_URL_14
     
