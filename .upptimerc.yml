@@ -5,7 +5,10 @@ repo: upptime # The name of this repository
 sites:
   - name: Microsoft
     slug: node-MS
-    check: "tcp-ping"
+    expectedStatusCodes:
+  - 200
+  - 201
+  - 404
     url: https://www.microsoft.com
   - name: Google
     slug: node-GO
@@ -18,7 +21,11 @@ sites:
     url: https://facebook.com
   - name: Webex
     slug: node-WX
-    url: https://www.webex.com
+    expectedStatusCodes:
+  - 200
+  - 201
+  - 404
+    url: https://client-jp.bcld.webex.com
   - name: Teams
     slug: node-TS
     url: https://teams.cloud.microsoft
@@ -33,7 +40,7 @@ sites:
     url: $TARGET_URL_1
   - name: DNS
     slug: node-A2
-    check: "tcp-ping"
+    port: 443
     url: $TARGET_URL_2
   - name: J1
     slug: node-J1
@@ -69,6 +76,8 @@ sites:
     url: $TARGET_URL_12
   - name: Support (J)
     slug: node-S1
+    check: "tcp-ping"
+    port: 853
     url: $TARGET_URL_13
   - name: Comlaude
     slug: node-CL
