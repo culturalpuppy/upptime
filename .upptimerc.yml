@@ -31,7 +31,7 @@ sites:
     url: https://teams.cloud.microsoft
   - name: Outlook
     slug: node-OL
-    url: https://outlook.cloud.microsoft
+    url: https://outlook.live.com
   - name: Cloudflare
     slug: node-C
     url: https://one.one.one.one
@@ -40,7 +40,6 @@ sites:
     url: $TARGET_URL_1
   - name: DNS
     slug: node-A2
-    port: 443
     url: $TARGET_URL_2
   - name: J1
     slug: node-J1
@@ -76,8 +75,10 @@ sites:
     url: $TARGET_URL_12
   - name: Support (J)
     slug: node-S1
-    check: "tcp-ping"
-    port: 853
+    expectedStatusCodes:
+    - 200
+    - 201
+    - 404
     url: $TARGET_URL_13
   - name: Comlaude
     slug: node-CL
