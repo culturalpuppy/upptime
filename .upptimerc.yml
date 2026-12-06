@@ -12,11 +12,27 @@ sites:
   - name: NASA
     slug: node-NA
     url: https://nasa.gov
+  - name: Meta
+    slug: node-FB
+    url: https://facebook.com
+  - name: Webex
+    slug: node-WX
+    url: https://client-jp.bcld.webex.com
+  - name: Teams
+    slug: node-TS
+    url: https://teams.cloud.microsoft
+  - name: Outlook
+    slug: node-OL
+    url: https://outlook.cloud.microsoft
+  - name: Cloudflare
+    slug: node-C
+    url: https://one.one.one.one
   - name: Front Page
     slug: node-A1
     url: $TARGET_URL_1
   - name: DNS
     slug: node-A2
+    ipv6: true
     url: $TARGET_URL_2
   - name: J1
     slug: node-J1
@@ -42,6 +58,34 @@ sites:
   - name: COM Reserve
     slug: node-C3
     url: $TARGET_URL_10
+  - name: TLD WEB
+    slug: node-D1
+    url: $TARGET_URL_11
+  - name: TLD DNS
+    slug: node-D2
+    url: $TARGET_URL_12
+  - name: Support (J)
+    slug: node-S1
+    url: $TARGET_URL_13
+  - name: Comlaude
+    slug: node-CL
+    url: www.comlaude.com
+ - name: ICANN
+    slug: node-IC
+    url: www.icann.org
+ - name: APNIC
+    slug: node-AP
+    url: www.apnic.net
+ - name: FET
+    slug: node-FE
+    url: mm.fetnet.net
+ - name: GSM
+    slug: node-TM
+    url: www.taiwanmobile.com
+ - name: IMC
+    slug: node-IMC
+    url: $TARGET_URL_14
+    
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
