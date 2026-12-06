@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.microsoft.com.ico",
     "slug": "microsoft",
     "status": "down",
-    "uptime": "38.88%",
-    "uptimeDay": "38.88%",
-    "uptimeWeek": "38.88%",
-    "uptimeMonth": "38.88%",
-    "uptimeYear": "38.88%",
+    "uptime": "32.76%",
+    "uptimeDay": "32.76%",
+    "uptimeWeek": "32.76%",
+    "uptimeMonth": "32.76%",
+    "uptimeYear": "32.76%",
     "time": 81,
     "timeDay": 81,
     "timeWeek": 81,
@@ -62,7 +62,7 @@
     "slug": "secret-site",
     "status": "down",
     "uptime": "100.00%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
@@ -71,6 +71,8 @@
     "timeWeek": 0,
     "timeMonth": 0,
     "timeYear": 0,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-06": 0
+    }
   }
 ]
