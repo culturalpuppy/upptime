@@ -274,20 +274,20 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
-    "uptime": "98.39%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "98.39%",
-    "uptimeMonth": "98.39%",
-    "uptimeYear": "98.39%",
-    "time": 888,
-    "timeDay": 1080,
-    "timeWeek": 888,
-    "timeMonth": 888,
-    "timeYear": 888,
+    "status": "up",
+    "uptime": "98.38%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "98.38%",
+    "uptimeMonth": "98.38%",
+    "uptimeYear": "98.38%",
+    "time": 886,
+    "timeDay": 1069,
+    "timeWeek": 886,
+    "timeMonth": 886,
+    "timeYear": 886,
     "dailyMinutesDown": {
       "2026-12-06": 96,
-      "2026-12-10": 0
+      "2026-12-10": 1
     }
   },
   {
