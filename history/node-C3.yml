@@ -1,7 +1,7 @@
 url: $TARGET_URL_10
-status: down
-code: 502
-responseTime: 477
-lastUpdated: 2026-12-13T15:01:30.045Z
+status: up
+code: 200
+responseTime: 694
+lastUpdated: 2026-12-13T15:10:21.418Z
 startTime: 2026-12-06T01:38:10.325Z
 generator: Upptime <https://github.com/upptime/upptime>
