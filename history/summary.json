@@ -42,12 +42,12 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "down",
-    "uptime": "99.46%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.46%",
-    "uptimeYear": "99.46%",
+    "status": "up",
+    "uptime": "99.41%",
+    "uptimeDay": "99.59%",
+    "uptimeWeek": "99.94%",
+    "uptimeMonth": "99.41%",
+    "uptimeYear": "99.41%",
     "time": 189,
     "timeDay": 193,
     "timeWeek": 186,
@@ -55,7 +55,7 @@
     "timeYear": 189,
     "dailyMinutesDown": {
       "2026-12-06": 60,
-      "2026-12-13": 1
+      "2026-12-13": 6
     }
   },
   {
@@ -340,11 +340,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-C3",
     "status": "down",
-    "uptime": "96.50%",
-    "uptimeDay": "78.76%",
-    "uptimeWeek": "96.97%",
-    "uptimeMonth": "96.50%",
-    "uptimeYear": "96.50%",
+    "uptime": "96.45%",
+    "uptimeDay": "78.35%",
+    "uptimeWeek": "96.91%",
+    "uptimeMonth": "96.45%",
+    "uptimeYear": "96.45%",
     "time": 734,
     "timeDay": 730,
     "timeWeek": 737,
@@ -352,7 +352,7 @@
     "timeYear": 734,
     "dailyMinutesDown": {
       "2026-12-06": 86,
-      "2026-12-13": 306
+      "2026-12-13": 312
     }
   },
   {
@@ -399,11 +399,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-S1",
     "status": "down",
-    "uptime": "92.09%",
-    "uptimeDay": "74.60%",
-    "uptimeWeek": "96.37%",
-    "uptimeMonth": "92.09%",
-    "uptimeYear": "92.09%",
+    "uptime": "92.04%",
+    "uptimeDay": "74.19%",
+    "uptimeWeek": "96.31%",
+    "uptimeMonth": "92.04%",
+    "uptimeYear": "92.04%",
     "time": 696,
     "timeDay": 678,
     "timeWeek": 696,
@@ -411,7 +411,7 @@
     "timeYear": 696,
     "dailyMinutesDown": {
       "2026-12-06": 511,
-      "2026-12-13": 366
+      "2026-12-13": 372
     }
   },
   {
