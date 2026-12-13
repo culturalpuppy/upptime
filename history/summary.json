@@ -42,12 +42,12 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "down",
-    "uptime": "99.44%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.44%",
-    "uptimeYear": "99.44%",
+    "status": "up",
+    "uptime": "99.42%",
+    "uptimeDay": "99.81%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.42%",
+    "uptimeYear": "99.42%",
     "time": 190,
     "timeDay": 195,
     "timeWeek": 187,
@@ -55,7 +55,7 @@
     "timeYear": 190,
     "dailyMinutesDown": {
       "2026-12-06": 60,
-      "2026-12-13": 1
+      "2026-12-13": 3
     }
   },
   {
@@ -236,11 +236,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J3",
     "status": "up",
-    "uptime": "99.20%",
+    "uptime": "99.21%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.20%",
-    "uptimeYear": "99.20%",
+    "uptimeMonth": "99.21%",
+    "uptimeYear": "99.21%",
     "time": 384,
     "timeDay": 355,
     "timeWeek": 384,
@@ -299,7 +299,7 @@
     "slug": "node-C1",
     "status": "up",
     "uptime": "98.70%",
-    "uptimeDay": "99.52%",
+    "uptimeDay": "99.71%",
     "uptimeWeek": "99.46%",
     "uptimeMonth": "98.70%",
     "uptimeYear": "98.70%",
@@ -320,7 +320,7 @@
     "slug": "node-C2",
     "status": "up",
     "uptime": "98.75%",
-    "uptimeDay": "99.86%",
+    "uptimeDay": "100.00%",
     "uptimeWeek": "99.51%",
     "uptimeMonth": "98.75%",
     "uptimeYear": "98.75%",
@@ -398,11 +398,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-S1",
     "status": "down",
-    "uptime": "94.79%",
-    "uptimeDay": "96.67%",
-    "uptimeWeek": "99.52%",
-    "uptimeMonth": "94.79%",
-    "uptimeYear": "94.79%",
+    "uptime": "94.77%",
+    "uptimeDay": "96.48%",
+    "uptimeWeek": "99.50%",
+    "uptimeMonth": "94.77%",
+    "uptimeYear": "94.77%",
     "time": 697,
     "timeDay": 691,
     "timeWeek": 697,
@@ -410,7 +410,7 @@
     "timeYear": 697,
     "dailyMinutesDown": {
       "2026-12-06": 511,
-      "2026-12-13": 48
+      "2026-12-13": 51
     }
   },
   {
