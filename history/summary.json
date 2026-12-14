@@ -42,12 +42,12 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "down",
-    "uptime": "99.47%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.47%",
-    "uptimeYear": "99.47%",
+    "status": "up",
+    "uptime": "99.43%",
+    "uptimeDay": "99.67%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.43%",
+    "uptimeYear": "99.43%",
     "time": 188,
     "timeDay": 178,
     "timeWeek": 187,
@@ -55,7 +55,7 @@
     "timeYear": 188,
     "dailyMinutesDown": {
       "2026-12-06": 60,
-      "2026-12-14": 1
+      "2026-12-14": 5
     }
   },
   {
@@ -82,11 +82,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.webex.com.ico",
     "slug": "node-WX",
     "status": "up",
-    "uptime": "95.36%",
+    "uptime": "95.37%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "95.36%",
-    "uptimeYear": "95.36%",
+    "uptimeMonth": "95.37%",
+    "uptimeYear": "95.37%",
     "time": 142,
     "timeDay": 139,
     "timeWeek": 145,
@@ -340,11 +340,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-C3",
     "status": "down",
-    "uptime": "94.23%",
-    "uptimeDay": "60.01%",
-    "uptimeWeek": "94.29%",
-    "uptimeMonth": "94.23%",
-    "uptimeYear": "94.23%",
+    "uptime": "94.19%",
+    "uptimeDay": "59.67%",
+    "uptimeWeek": "94.24%",
+    "uptimeMonth": "94.19%",
+    "uptimeYear": "94.19%",
     "time": 734,
     "timeDay": 726,
     "timeWeek": 738,
@@ -353,7 +353,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 86,
       "2026-12-13": 524,
-      "2026-12-14": 52
+      "2026-12-14": 56
     }
   },
   {
@@ -400,11 +400,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-S1",
     "status": "down",
-    "uptime": "89.90%",
-    "uptimeDay": "55.85%",
-    "uptimeWeek": "93.69%",
-    "uptimeMonth": "89.90%",
-    "uptimeYear": "89.90%",
+    "uptime": "89.86%",
+    "uptimeDay": "55.51%",
+    "uptimeWeek": "93.64%",
+    "uptimeMonth": "89.86%",
+    "uptimeYear": "89.86%",
     "time": 696,
     "timeDay": 672,
     "timeWeek": 697,
@@ -413,7 +413,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 511,
       "2026-12-13": 584,
-      "2026-12-14": 52
+      "2026-12-14": 57
     }
   },
   {
