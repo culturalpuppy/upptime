@@ -12,7 +12,7 @@
     "uptimeYear": "95.92%",
     "time": 4265,
     "timeDay": 1279,
-    "timeWeek": 4194,
+    "timeWeek": 4207,
     "timeMonth": 4265,
     "timeYear": 4265,
     "dailyMinutesDown": {
@@ -42,20 +42,20 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "down",
-    "uptime": "99.47%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.47%",
-    "uptimeYear": "99.47%",
+    "status": "up",
+    "uptime": "99.46%",
+    "uptimeDay": "99.88%",
+    "uptimeWeek": "99.98%",
+    "uptimeMonth": "99.46%",
+    "uptimeYear": "99.46%",
     "time": 188,
-    "timeDay": 176,
+    "timeDay": 175,
     "timeWeek": 186,
     "timeMonth": 188,
     "timeYear": 188,
     "dailyMinutesDown": {
       "2026-12-06": 60,
-      "2026-12-14": 1
+      "2026-12-14": 2
     }
   },
   {
@@ -165,7 +165,7 @@
     "uptimeYear": "100.00%",
     "time": 517,
     "timeDay": 466,
-    "timeWeek": 505,
+    "timeWeek": 507,
     "timeMonth": 517,
     "timeYear": 517,
     "dailyMinutesDown": {}
@@ -203,7 +203,7 @@
     "uptimeYear": "99.25%",
     "time": 386,
     "timeDay": 372,
-    "timeWeek": 387,
+    "timeWeek": 386,
     "timeMonth": 386,
     "timeYear": 386,
     "dailyMinutesDown": {
@@ -283,7 +283,7 @@
     "uptimeYear": "98.89%",
     "time": 912,
     "timeDay": 956,
-    "timeWeek": 922,
+    "timeWeek": 924,
     "timeMonth": 912,
     "timeYear": 912,
     "dailyMinutesDown": {
@@ -305,7 +305,7 @@
     "uptimeYear": "98.78%",
     "time": 1808,
     "timeDay": 1012,
-    "timeWeek": 1803,
+    "timeWeek": 1804,
     "timeMonth": 1808,
     "timeYear": 1808,
     "dailyMinutesDown": {
@@ -340,20 +340,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-C3",
     "status": "down",
-    "uptime": "93.91%",
-    "uptimeDay": "57.23%",
-    "uptimeWeek": "93.89%",
-    "uptimeMonth": "93.91%",
-    "uptimeYear": "93.91%",
+    "uptime": "93.89%",
+    "uptimeDay": "57.11%",
+    "uptimeWeek": "93.87%",
+    "uptimeMonth": "93.89%",
+    "uptimeYear": "93.89%",
     "time": 734,
     "timeDay": 725,
-    "timeWeek": 738,
+    "timeWeek": 737,
     "timeMonth": 734,
     "timeYear": 734,
     "dailyMinutesDown": {
       "2026-12-06": 86,
       "2026-12-13": 524,
-      "2026-12-14": 92
+      "2026-12-14": 93
     }
   },
   {
@@ -400,20 +400,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-S1",
     "status": "down",
-    "uptime": "89.58%",
-    "uptimeDay": "53.07%",
-    "uptimeWeek": "93.30%",
-    "uptimeMonth": "89.58%",
-    "uptimeYear": "89.58%",
+    "uptime": "89.57%",
+    "uptimeDay": "52.95%",
+    "uptimeWeek": "93.28%",
+    "uptimeMonth": "89.57%",
+    "uptimeYear": "89.57%",
     "time": 696,
     "timeDay": 672,
-    "timeWeek": 697,
+    "timeWeek": 696,
     "timeMonth": 696,
     "timeYear": 696,
     "dailyMinutesDown": {
       "2026-12-06": 511,
       "2026-12-13": 584,
-      "2026-12-14": 92
+      "2026-12-14": 93
     }
   },
   {
@@ -429,7 +429,7 @@
     "uptimeYear": "100.00%",
     "time": 1404,
     "timeDay": 1290,
-    "timeWeek": 1405,
+    "timeWeek": 1406,
     "timeMonth": 1404,
     "timeYear": 1404,
     "dailyMinutesDown": {}
@@ -465,7 +465,7 @@
     "uptimeYear": "100.00%",
     "time": 215,
     "timeDay": 142,
-    "timeWeek": 219,
+    "timeWeek": 220,
     "timeMonth": 215,
     "timeYear": 215,
     "dailyMinutesDown": {}
@@ -483,7 +483,7 @@
     "uptimeYear": "100.00%",
     "time": 1418,
     "timeDay": 1437,
-    "timeWeek": 1425,
+    "timeWeek": 1424,
     "timeMonth": 1418,
     "timeYear": 1418,
     "dailyMinutesDown": {}
@@ -519,7 +519,7 @@
     "uptimeYear": "100.00%",
     "time": 1694,
     "timeDay": 1671,
-    "timeWeek": 1701,
+    "timeWeek": 1700,
     "timeMonth": 1694,
     "timeYear": 1694,
     "dailyMinutesDown": {}
@@ -537,7 +537,7 @@
     "uptimeYear": "99.84%",
     "time": 1061,
     "timeDay": 1054,
-    "timeWeek": 1065,
+    "timeWeek": 1064,
     "timeMonth": 1061,
     "timeYear": 1061,
     "dailyMinutesDown": {
