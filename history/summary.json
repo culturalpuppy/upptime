@@ -274,22 +274,22 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
-    "uptime": "98.93%",
-    "uptimeDay": "98.85%",
-    "uptimeWeek": "99.68%",
-    "uptimeMonth": "98.93%",
-    "uptimeYear": "98.93%",
-    "time": 920,
-    "timeDay": 980,
+    "status": "up",
+    "uptime": "98.92%",
+    "uptimeDay": "98.80%",
+    "uptimeWeek": "99.67%",
+    "uptimeMonth": "98.92%",
+    "uptimeYear": "98.92%",
+    "time": 919,
+    "timeDay": 973,
     "timeWeek": 936,
-    "timeMonth": 920,
-    "timeYear": 920,
+    "timeMonth": 919,
+    "timeYear": 919,
     "dailyMinutesDown": {
       "2026-12-06": 96,
       "2026-12-12": 16,
       "2026-12-13": 16,
-      "2026-12-14": 1
+      "2026-12-14": 2
     }
   },
   {
@@ -340,11 +340,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-C3",
     "status": "down",
-    "uptime": "90.07%",
-    "uptimeDay": "23.15%",
-    "uptimeWeek": "89.02%",
-    "uptimeMonth": "90.07%",
-    "uptimeYear": "90.07%",
+    "uptime": "90.05%",
+    "uptimeDay": "23.03%",
+    "uptimeWeek": "89.00%",
+    "uptimeMonth": "90.05%",
+    "uptimeYear": "90.05%",
     "time": 734,
     "timeDay": 652,
     "timeWeek": 737,
@@ -353,7 +353,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 86,
       "2026-12-13": 524,
-      "2026-12-14": 582
+      "2026-12-14": 584
     }
   },
   {
@@ -400,11 +400,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-S1",
     "status": "down",
-    "uptime": "85.89%",
-    "uptimeDay": "18.99%",
-    "uptimeWeek": "88.43%",
-    "uptimeMonth": "85.89%",
-    "uptimeYear": "85.89%",
+    "uptime": "85.87%",
+    "uptimeDay": "18.87%",
+    "uptimeWeek": "88.41%",
+    "uptimeMonth": "85.87%",
+    "uptimeYear": "85.87%",
     "time": 696,
     "timeDay": 605,
     "timeWeek": 697,
@@ -413,7 +413,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 511,
       "2026-12-13": 584,
-      "2026-12-14": 582
+      "2026-12-14": 584
     }
   },
   {
