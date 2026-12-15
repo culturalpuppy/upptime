@@ -120,11 +120,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/outlook.live.com.ico",
     "slug": "node-OL",
     "status": "up",
-    "uptime": "96.23%",
+    "uptime": "96.24%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "96.23%",
-    "uptimeYear": "96.23%",
+    "uptimeMonth": "96.24%",
+    "uptimeYear": "96.24%",
     "time": 60,
     "timeDay": 287,
     "timeWeek": 67,
@@ -275,23 +275,23 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
+    "status": "up",
     "uptime": "98.85%",
-    "uptimeDay": "97.85%",
-    "uptimeWeek": "99.36%",
+    "uptimeDay": "97.79%",
+    "uptimeWeek": "99.35%",
     "uptimeMonth": "98.85%",
     "uptimeYear": "98.85%",
-    "time": 923,
-    "timeDay": 849,
-    "timeWeek": 949,
-    "timeMonth": 923,
-    "timeYear": 923,
+    "time": 922,
+    "timeDay": 844,
+    "timeWeek": 948,
+    "timeMonth": 922,
+    "timeYear": 922,
     "dailyMinutesDown": {
       "2026-12-06": 96,
       "2026-12-12": 16,
       "2026-12-13": 16,
       "2026-12-14": 2,
-      "2026-12-15": 31
+      "2026-12-15": 32
     }
   },
   {
@@ -532,19 +532,18 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
     "status": "up",
-    "uptime": "99.82%",
-    "uptimeDay": "99.55%",
-    "uptimeWeek": "99.94%",
-    "uptimeMonth": "99.82%",
-    "uptimeYear": "99.82%",
+    "uptime": "99.87%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.87%",
     "time": 1064,
     "timeDay": 1085,
     "timeWeek": 1068,
     "timeMonth": 1064,
     "timeYear": 1064,
     "dailyMinutesDown": {
-      "2026-12-06": 18,
-      "2026-12-15": 6
+      "2026-12-06": 18
     }
   }
 ]
