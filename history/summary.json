@@ -42,20 +42,21 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "up",
-    "uptime": "99.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.57%",
-    "uptimeYear": "99.57%",
+    "status": "down",
+    "uptime": "99.56%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.56%",
+    "uptimeYear": "99.56%",
     "time": 188,
-    "timeDay": 189,
-    "timeWeek": 192,
+    "timeDay": 188,
+    "timeWeek": 191,
     "timeMonth": 188,
     "timeYear": 188,
     "dailyMinutesDown": {
       "2026-12-06": 60,
-      "2026-12-15": 15
+      "2026-12-15": 15,
+      "2026-12-18": 1
     }
   },
   {
@@ -176,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "81.00%",
+    "uptime": "80.99%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "73.86%",
-    "uptimeMonth": "81.00%",
-    "uptimeYear": "81.00%",
+    "uptimeWeek": "73.84%",
+    "uptimeMonth": "80.99%",
+    "uptimeYear": "80.99%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 1444,
@@ -188,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-18": 146,
+      "2026-12-18": 148,
       "2026-12-17": 1440,
       "2026-12-16": 1049
     }
@@ -278,14 +279,14 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
-    "uptime": "98.51%",
-    "uptimeDay": "93.52%",
-    "uptimeWeek": "98.39%",
-    "uptimeMonth": "98.51%",
-    "uptimeYear": "98.51%",
+    "status": "up",
+    "uptime": "98.50%",
+    "uptimeDay": "93.43%",
+    "uptimeWeek": "98.38%",
+    "uptimeMonth": "98.50%",
+    "uptimeYear": "98.50%",
     "time": 947,
-    "timeDay": 1169,
+    "timeDay": 1165,
     "timeWeek": 981,
     "timeMonth": 947,
     "timeYear": 947,
@@ -297,7 +298,7 @@
       "2026-12-15": 19,
       "2026-12-16": 16,
       "2026-12-17": 74,
-      "2026-12-18": 20
+      "2026-12-18": 21
     }
   },
   {
