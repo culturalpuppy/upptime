@@ -42,21 +42,21 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "down",
-    "uptime": "99.56%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.84%",
-    "uptimeMonth": "99.56%",
-    "uptimeYear": "99.56%",
+    "status": "up",
+    "uptime": "99.54%",
+    "uptimeDay": "99.68%",
+    "uptimeWeek": "99.80%",
+    "uptimeMonth": "99.54%",
+    "uptimeYear": "99.54%",
     "time": 187,
-    "timeDay": 180,
+    "timeDay": 182,
     "timeWeek": 190,
     "timeMonth": 187,
     "timeYear": 187,
     "dailyMinutesDown": {
       "2026-12-06": 60,
       "2026-12-15": 15,
-      "2026-12-18": 1
+      "2026-12-18": 5
     }
   },
   {
@@ -177,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "80.82%",
+    "uptime": "80.77%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "73.45%",
-    "uptimeMonth": "80.82%",
-    "uptimeYear": "80.82%",
+    "uptimeWeek": "73.36%",
+    "uptimeMonth": "80.77%",
+    "uptimeYear": "80.77%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 1447,
@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-18": 187,
+      "2026-12-18": 196,
       "2026-12-17": 1440,
       "2026-12-16": 1049
     }
@@ -287,7 +287,7 @@
     "uptimeYear": "98.52%",
     "time": 949,
     "timeDay": 1150,
-    "timeWeek": 986,
+    "timeWeek": 987,
     "timeMonth": 949,
     "timeYear": 949,
     "dailyMinutesDown": {
@@ -314,7 +314,7 @@
     "uptimeYear": "99.19%",
     "time": 1631,
     "timeDay": 1230,
-    "timeWeek": 1459,
+    "timeWeek": 1457,
     "timeMonth": 1631,
     "timeYear": 1631,
     "dailyMinutesDown": {
@@ -540,19 +540,20 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "up",
-    "uptime": "99.90%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.90%",
+    "status": "down",
+    "uptime": "99.89%",
+    "uptimeDay": "99.93%",
+    "uptimeWeek": "99.99%",
+    "uptimeMonth": "99.89%",
+    "uptimeYear": "99.89%",
     "time": 1061,
     "timeDay": 1042,
     "timeWeek": 1064,
     "timeMonth": 1061,
     "timeYear": 1061,
     "dailyMinutesDown": {
-      "2026-12-06": 18
+      "2026-12-06": 18,
+      "2026-12-18": 1
     }
   }
 ]
