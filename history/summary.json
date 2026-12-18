@@ -120,11 +120,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/outlook.live.com.ico",
     "slug": "node-OL",
     "status": "up",
-    "uptime": "97.12%",
+    "uptime": "97.13%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "97.12%",
-    "uptimeYear": "97.12%",
+    "uptimeMonth": "97.13%",
+    "uptimeYear": "97.13%",
     "time": 58,
     "timeDay": 30,
     "timeWeek": 78,
@@ -176,11 +176,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "76.64%",
+    "uptime": "76.61%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "64.07%",
-    "uptimeMonth": "76.64%",
-    "uptimeYear": "76.64%",
+    "uptimeWeek": "64.00%",
+    "uptimeMonth": "76.61%",
+    "uptimeYear": "76.61%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 1443,
@@ -188,7 +188,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-18": 1133,
+      "2026-12-18": 1140,
       "2026-12-17": 1440,
       "2026-12-16": 1049
     }
@@ -278,17 +278,17 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
-    "uptime": "98.43%",
-    "uptimeDay": "92.71%",
-    "uptimeWeek": "98.10%",
-    "uptimeMonth": "98.43%",
-    "uptimeYear": "98.43%",
-    "time": 957,
-    "timeDay": 1083,
-    "timeWeek": 984,
-    "timeMonth": 957,
-    "timeYear": 957,
+    "status": "up",
+    "uptime": "98.42%",
+    "uptimeDay": "92.61%",
+    "uptimeWeek": "98.09%",
+    "uptimeMonth": "98.42%",
+    "uptimeYear": "98.42%",
+    "time": 961,
+    "timeDay": 1124,
+    "timeWeek": 990,
+    "timeMonth": 961,
+    "timeYear": 961,
     "dailyMinutesDown": {
       "2026-12-06": 96,
       "2026-12-12": 16,
@@ -297,7 +297,7 @@
       "2026-12-15": 19,
       "2026-12-16": 16,
       "2026-12-17": 74,
-      "2026-12-18": 48
+      "2026-12-18": 50
     }
   },
   {
@@ -540,11 +540,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
     "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.90%",
+    "uptime": "99.86%",
+    "uptimeDay": "99.43%",
+    "uptimeWeek": "99.92%",
+    "uptimeMonth": "99.86%",
+    "uptimeYear": "99.86%",
     "time": 1062,
     "timeDay": 1064,
     "timeWeek": 1066,
@@ -552,7 +552,7 @@
     "timeYear": 1062,
     "dailyMinutesDown": {
       "2026-12-06": 18,
-      "2026-12-18": 1
+      "2026-12-18": 8
     }
   }
 ]
