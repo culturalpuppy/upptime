@@ -178,7 +178,7 @@
     "status": "down",
     "uptime": "70.18%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "47.35%",
+    "uptimeWeek": "47.33%",
     "uptimeMonth": "70.18%",
     "uptimeYear": "70.18%",
     "time": 1362,
@@ -188,7 +188,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-19": 1378,
+      "2026-12-19": 1380,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1049
@@ -279,15 +279,15 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
+    "status": "up",
     "uptime": "98.30%",
-    "uptimeDay": "95.54%",
-    "uptimeWeek": "97.75%",
+    "uptimeDay": "95.45%",
+    "uptimeWeek": "97.74%",
     "uptimeMonth": "98.30%",
     "uptimeYear": "98.30%",
     "time": 952,
-    "timeDay": 855,
-    "timeWeek": 984,
+    "timeDay": 853,
+    "timeWeek": 983,
     "timeMonth": 952,
     "timeYear": 952,
     "dailyMinutesDown": {
@@ -299,7 +299,7 @@
       "2026-12-16": 16,
       "2026-12-17": 74,
       "2026-12-18": 36,
-      "2026-12-19": 64
+      "2026-12-19": 65
     }
   },
   {
@@ -351,7 +351,7 @@
     "slug": "node-C3",
     "status": "up",
     "uptime": "91.48%",
-    "uptimeDay": "99.83%",
+    "uptimeDay": "99.96%",
     "uptimeWeek": "83.94%",
     "uptimeMonth": "91.48%",
     "uptimeYear": "91.48%",
@@ -413,7 +413,7 @@
     "slug": "node-S1",
     "status": "up",
     "uptime": "89.01%",
-    "uptimeDay": "99.83%",
+    "uptimeDay": "99.96%",
     "uptimeWeek": "83.39%",
     "uptimeMonth": "89.01%",
     "uptimeYear": "89.01%",
@@ -544,11 +544,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
     "status": "up",
-    "uptime": "99.76%",
-    "uptimeDay": "97.95%",
-    "uptimeWeek": "99.71%",
-    "uptimeMonth": "99.76%",
-    "uptimeYear": "99.76%",
+    "uptime": "99.79%",
+    "uptimeDay": "98.42%",
+    "uptimeWeek": "99.77%",
+    "uptimeMonth": "99.79%",
+    "uptimeYear": "99.79%",
     "time": 1064,
     "timeDay": 1079,
     "timeWeek": 1067,
@@ -556,7 +556,7 @@
     "timeYear": 1064,
     "dailyMinutesDown": {
       "2026-12-06": 18,
-      "2026-12-19": 30
+      "2026-12-19": 23
     }
   }
 ]
