@@ -176,11 +176,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "71.33%",
+    "uptime": "71.31%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "50.54%",
-    "uptimeMonth": "71.33%",
-    "uptimeYear": "71.33%",
+    "uptimeWeek": "50.48%",
+    "uptimeMonth": "71.31%",
+    "uptimeYear": "71.31%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 1410,
@@ -188,7 +188,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-19": 1056,
+      "2026-12-19": 1063,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1049
@@ -280,11 +280,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
     "status": "down",
-    "uptime": "98.36%",
-    "uptimeDay": "96.67%",
-    "uptimeWeek": "97.75%",
-    "uptimeMonth": "98.36%",
-    "uptimeYear": "98.36%",
+    "uptime": "98.33%",
+    "uptimeDay": "96.21%",
+    "uptimeWeek": "97.68%",
+    "uptimeMonth": "98.33%",
+    "uptimeYear": "98.33%",
     "time": 949,
     "timeDay": 832,
     "timeWeek": 980,
@@ -299,7 +299,7 @@
       "2026-12-16": 16,
       "2026-12-17": 74,
       "2026-12-18": 36,
-      "2026-12-19": 48
+      "2026-12-19": 54
     }
   },
   {
@@ -543,20 +543,20 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "down",
-    "uptime": "99.90%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.90%",
-    "uptimeYear": "99.90%",
-    "time": 1064,
-    "timeDay": 1090,
+    "status": "up",
+    "uptime": "99.87%",
+    "uptimeDay": "99.54%",
+    "uptimeWeek": "99.93%",
+    "uptimeMonth": "99.87%",
+    "uptimeYear": "99.87%",
+    "time": 1065,
+    "timeDay": 1095,
     "timeWeek": 1068,
-    "timeMonth": 1064,
-    "timeYear": 1064,
+    "timeMonth": 1065,
+    "timeYear": 1065,
     "dailyMinutesDown": {
       "2026-12-06": 18,
-      "2026-12-19": 1
+      "2026-12-19": 7
     }
   }
 ]
