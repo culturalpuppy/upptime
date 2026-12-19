@@ -176,11 +176,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "74.29%",
+    "uptime": "74.28%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "58.32%",
-    "uptimeMonth": "74.29%",
-    "uptimeYear": "74.29%",
+    "uptimeWeek": "58.28%",
+    "uptimeMonth": "74.28%",
+    "uptimeYear": "74.28%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 1432,
@@ -188,7 +188,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-19": 272,
+      "2026-12-19": 276,
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 1049
@@ -279,15 +279,15 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
-    "uptime": "98.53%",
-    "uptimeDay": "98.66%",
-    "uptimeWeek": "98.21%",
-    "uptimeMonth": "98.53%",
-    "uptimeYear": "98.53%",
+    "status": "up",
+    "uptime": "98.52%",
+    "uptimeDay": "98.46%",
+    "uptimeWeek": "98.18%",
+    "uptimeMonth": "98.52%",
+    "uptimeYear": "98.52%",
     "time": 960,
-    "timeDay": 1127,
-    "timeWeek": 983,
+    "timeDay": 1120,
+    "timeWeek": 981,
     "timeMonth": 960,
     "timeYear": 960,
     "dailyMinutesDown": {
@@ -299,7 +299,7 @@
       "2026-12-16": 16,
       "2026-12-17": 74,
       "2026-12-18": 36,
-      "2026-12-19": 2
+      "2026-12-19": 5
     }
   },
   {
@@ -315,7 +315,7 @@
     "uptimeYear": "99.25%",
     "time": 1596,
     "timeDay": 950,
-    "timeWeek": 1330,
+    "timeWeek": 1329,
     "timeMonth": 1596,
     "timeYear": 1596,
     "dailyMinutesDown": {
@@ -443,7 +443,7 @@
     "uptimeYear": "100.00%",
     "time": 1420,
     "timeDay": 1227,
-    "timeWeek": 1444,
+    "timeWeek": 1446,
     "timeMonth": 1420,
     "timeYear": 1420,
     "dailyMinutesDown": {}
@@ -497,7 +497,7 @@
     "uptimeYear": "100.00%",
     "time": 1383,
     "timeDay": 1435,
-    "timeWeek": 1369,
+    "timeWeek": 1368,
     "timeMonth": 1383,
     "timeYear": 1383,
     "dailyMinutesDown": {}
@@ -533,7 +533,7 @@
     "uptimeYear": "100.00%",
     "time": 1703,
     "timeDay": 2059,
-    "timeWeek": 1704,
+    "timeWeek": 1705,
     "timeMonth": 1703,
     "timeYear": 1703,
     "dailyMinutesDown": {}
