@@ -42,20 +42,21 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "up",
-    "uptime": "99.67%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "99.85%",
-    "uptimeMonth": "99.67%",
-    "uptimeYear": "99.67%",
+    "status": "down",
+    "uptime": "99.66%",
+    "uptimeDay": "99.96%",
+    "uptimeWeek": "99.84%",
+    "uptimeMonth": "99.66%",
+    "uptimeYear": "99.66%",
     "time": 184,
-    "timeDay": 179,
+    "timeDay": 178,
     "timeWeek": 181,
     "timeMonth": 184,
     "timeYear": 184,
     "dailyMinutesDown": {
       "2026-12-06": 60,
-      "2026-12-15": 15
+      "2026-12-15": 15,
+      "2026-12-21": 1
     }
   },
   {
@@ -176,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "62.03%",
+    "uptime": "62.02%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "21.26%",
-    "uptimeMonth": "62.03%",
-    "uptimeYear": "62.03%",
+    "uptimeWeek": "21.22%",
+    "uptimeMonth": "62.02%",
+    "uptimeYear": "62.02%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 1281,
@@ -188,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-21": 1128,
+      "2026-12-21": 1131,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -282,14 +283,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
     "status": "up",
-    "uptime": "98.11%",
-    "uptimeDay": "93.80%",
-    "uptimeWeek": "97.04%",
-    "uptimeMonth": "98.11%",
-    "uptimeYear": "98.11%",
+    "uptime": "98.14%",
+    "uptimeDay": "94.29%",
+    "uptimeWeek": "97.11%",
+    "uptimeMonth": "98.14%",
+    "uptimeYear": "98.14%",
     "time": 999,
     "timeDay": 1228,
-    "timeWeek": 1078,
+    "timeWeek": 1079,
     "timeMonth": 999,
     "timeYear": 999,
     "dailyMinutesDown": {
@@ -303,7 +304,7 @@
       "2026-12-18": 36,
       "2026-12-19": 63,
       "2026-12-20": 48,
-      "2026-12-21": 43
+      "2026-12-21": 36
     }
   },
   {
@@ -548,21 +549,21 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
     "status": "up",
-    "uptime": "99.27%",
-    "uptimeDay": "91.42%",
-    "uptimeWeek": "98.55%",
-    "uptimeMonth": "99.27%",
-    "uptimeYear": "99.27%",
+    "uptime": "99.28%",
+    "uptimeDay": "91.56%",
+    "uptimeWeek": "98.57%",
+    "uptimeMonth": "99.28%",
+    "uptimeYear": "99.28%",
     "time": 1062,
     "timeDay": 1041,
-    "timeWeek": 1064,
+    "timeWeek": 1063,
     "timeMonth": 1062,
     "timeYear": 1062,
     "dailyMinutesDown": {
       "2026-12-06": 18,
       "2026-12-19": 23,
       "2026-12-20": 44,
-      "2026-12-21": 79
+      "2026-12-21": 77
     }
   }
 ]
