@@ -178,7 +178,7 @@
     "status": "down",
     "uptime": "62.03%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "21.28%",
+    "uptimeWeek": "21.26%",
     "uptimeMonth": "62.03%",
     "uptimeYear": "62.03%",
     "time": 1362,
@@ -188,7 +188,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-21": 1126,
+      "2026-12-21": 1128,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
       "2026-12-18": 1440,
@@ -281,17 +281,17 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
-    "uptime": "98.12%",
-    "uptimeDay": "93.89%",
-    "uptimeWeek": "97.06%",
-    "uptimeMonth": "98.12%",
-    "uptimeYear": "98.12%",
-    "time": 997,
-    "timeDay": 1191,
-    "timeWeek": 1072,
-    "timeMonth": 997,
-    "timeYear": 997,
+    "status": "up",
+    "uptime": "98.11%",
+    "uptimeDay": "93.80%",
+    "uptimeWeek": "97.04%",
+    "uptimeMonth": "98.11%",
+    "uptimeYear": "98.11%",
+    "time": 999,
+    "timeDay": 1228,
+    "timeWeek": 1078,
+    "timeMonth": 999,
+    "timeYear": 999,
     "dailyMinutesDown": {
       "2026-12-06": 96,
       "2026-12-12": 16,
@@ -303,7 +303,7 @@
       "2026-12-18": 36,
       "2026-12-19": 63,
       "2026-12-20": 48,
-      "2026-12-21": 42
+      "2026-12-21": 43
     }
   },
   {
@@ -547,22 +547,22 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "down",
+    "status": "up",
     "uptime": "99.27%",
-    "uptimeDay": "91.48%",
-    "uptimeWeek": "98.56%",
+    "uptimeDay": "91.42%",
+    "uptimeWeek": "98.55%",
     "uptimeMonth": "99.27%",
     "uptimeYear": "99.27%",
     "time": 1062,
-    "timeDay": 1039,
-    "timeWeek": 1063,
+    "timeDay": 1041,
+    "timeWeek": 1064,
     "timeMonth": 1062,
     "timeYear": 1062,
     "dailyMinutesDown": {
       "2026-12-06": 18,
       "2026-12-19": 23,
       "2026-12-20": 44,
-      "2026-12-21": 78
+      "2026-12-21": 79
     }
   }
 ]
