@@ -177,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "58.91%",
+    "uptime": "58.90%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "9.37%",
-    "uptimeMonth": "58.91%",
-    "uptimeYear": "58.91%",
+    "uptimeWeek": "9.34%",
+    "uptimeMonth": "58.90%",
+    "uptimeYear": "58.90%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 1352,
@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-22": 886,
+      "2026-12-22": 889,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -283,15 +283,15 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
-    "uptime": "98.21%",
-    "uptimeDay": "99.60%",
-    "uptimeWeek": "97.24%",
-    "uptimeMonth": "98.21%",
-    "uptimeYear": "98.21%",
+    "status": "up",
+    "uptime": "98.20%",
+    "uptimeDay": "99.46%",
+    "uptimeWeek": "97.22%",
+    "uptimeMonth": "98.20%",
+    "uptimeYear": "98.20%",
     "time": 1008,
-    "timeDay": 1544,
-    "timeWeek": 1119,
+    "timeDay": 1519,
+    "timeWeek": 1118,
     "timeMonth": 1008,
     "timeYear": 1008,
     "dailyMinutesDown": {
@@ -306,7 +306,7 @@
       "2026-12-19": 63,
       "2026-12-20": 48,
       "2026-12-21": 36,
-      "2026-12-22": 6
+      "2026-12-22": 8
     }
   },
   {
@@ -552,14 +552,14 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "down",
-    "uptime": "99.31%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "98.56%",
-    "uptimeMonth": "99.31%",
-    "uptimeYear": "99.31%",
+    "status": "up",
+    "uptime": "99.30%",
+    "uptimeDay": "99.79%",
+    "uptimeWeek": "98.54%",
+    "uptimeMonth": "99.30%",
+    "uptimeYear": "99.30%",
     "time": 1062,
-    "timeDay": 1059,
+    "timeDay": 1057,
     "timeWeek": 1064,
     "timeMonth": 1062,
     "timeYear": 1062,
@@ -568,7 +568,7 @@
       "2026-12-19": 23,
       "2026-12-20": 44,
       "2026-12-21": 77,
-      "2026-12-22": 1
+      "2026-12-22": 3
     }
   }
 ]
