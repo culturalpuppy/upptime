@@ -43,11 +43,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
     "status": "up",
-    "uptime": "99.24%",
-    "uptimeDay": "92.51%",
-    "uptimeWeek": "98.93%",
-    "uptimeMonth": "99.24%",
-    "uptimeYear": "99.24%",
+    "uptime": "99.25%",
+    "uptimeDay": "92.77%",
+    "uptimeWeek": "98.97%",
+    "uptimeMonth": "99.25%",
+    "uptimeYear": "99.25%",
     "time": 187,
     "timeDay": 263,
     "timeWeek": 191,
@@ -56,7 +56,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 60,
       "2026-12-15": 15,
-      "2026-12-22": 108
+      "2026-12-22": 104
     }
   },
   {
@@ -179,7 +179,7 @@
     "status": "down",
     "uptime": "58.44%",
     "uptimeDay": "0.00%",
-    "uptimeWeek": "7.49%",
+    "uptimeWeek": "7.46%",
     "uptimeMonth": "58.44%",
     "uptimeYear": "58.44%",
     "time": 1362,
@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-22": 1076,
+      "2026-12-22": 1078,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
       "2026-12-19": 1440,
@@ -283,17 +283,17 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
+    "status": "up",
     "uptime": "98.24%",
-    "uptimeDay": "99.93%",
-    "uptimeWeek": "97.29%",
+    "uptimeDay": "99.84%",
+    "uptimeWeek": "97.28%",
     "uptimeMonth": "98.24%",
     "uptimeYear": "98.24%",
-    "time": 1009,
-    "timeDay": 1243,
-    "timeWeek": 1122,
-    "timeMonth": 1009,
-    "timeYear": 1009,
+    "time": 1008,
+    "timeDay": 1253,
+    "timeWeek": 1120,
+    "timeMonth": 1008,
+    "timeYear": 1008,
     "dailyMinutesDown": {
       "2026-12-06": 96,
       "2026-12-12": 16,
@@ -306,7 +306,7 @@
       "2026-12-19": 63,
       "2026-12-20": 48,
       "2026-12-21": 36,
-      "2026-12-22": 1
+      "2026-12-22": 2
     }
   },
   {
@@ -559,7 +559,7 @@
     "uptimeMonth": "99.25%",
     "uptimeYear": "99.25%",
     "time": 1062,
-    "timeDay": 1061,
+    "timeDay": 1057,
     "timeWeek": 1059,
     "timeMonth": 1062,
     "timeYear": 1062,
