@@ -177,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "54.63%",
+    "uptime": "54.62%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "54.63%",
-    "uptimeYear": "54.63%",
+    "uptimeMonth": "54.62%",
+    "uptimeYear": "54.62%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 0,
@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-23": 1311,
+      "2026-12-23": 1318,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
       "2026-12-20": 1440,
@@ -284,15 +284,15 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
-    "uptime": "97.92%",
-    "uptimeDay": "92.09%",
-    "uptimeWeek": "96.33%",
-    "uptimeMonth": "97.92%",
-    "uptimeYear": "97.92%",
+    "status": "up",
+    "uptime": "97.91%",
+    "uptimeDay": "92.00%",
+    "uptimeWeek": "96.32%",
+    "uptimeMonth": "97.91%",
+    "uptimeYear": "97.91%",
     "time": 996,
-    "timeDay": 701,
-    "timeWeek": 1117,
+    "timeDay": 698,
+    "timeWeek": 1115,
     "timeMonth": 996,
     "timeYear": 996,
     "dailyMinutesDown": {
@@ -307,7 +307,7 @@
       "2026-12-19": 63,
       "2026-12-20": 48,
       "2026-12-21": 36,
-      "2026-12-23": 113
+      "2026-12-23": 114
     }
   },
   {
@@ -556,11 +556,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
     "status": "down",
-    "uptime": "98.44%",
-    "uptimeDay": "84.85%",
-    "uptimeWeek": "96.23%",
-    "uptimeMonth": "98.44%",
-    "uptimeYear": "98.44%",
+    "uptime": "98.41%",
+    "uptimeDay": "84.34%",
+    "uptimeWeek": "96.15%",
+    "uptimeMonth": "98.41%",
+    "uptimeYear": "98.41%",
     "time": 1060,
     "timeDay": 1027,
     "timeWeek": 1055,
@@ -572,7 +572,7 @@
       "2026-12-20": 44,
       "2026-12-21": 77,
       "2026-12-22": 18,
-      "2026-12-23": 218
+      "2026-12-23": 226
     }
   }
 ]
