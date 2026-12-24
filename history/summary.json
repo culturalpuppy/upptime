@@ -177,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "51.98%",
+    "uptime": "51.96%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "51.98%",
-    "uptimeYear": "51.98%",
+    "uptimeMonth": "51.96%",
+    "uptimeYear": "51.96%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 0,
@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-24": 1184,
+      "2026-12-24": 1191,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -285,12 +285,12 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "up",
-    "uptime": "98.02%",
-    "uptimeDay": "98.30%",
-    "uptimeWeek": "96.57%",
-    "uptimeMonth": "98.02%",
-    "uptimeYear": "98.02%",
+    "status": "down",
+    "uptime": "98.04%",
+    "uptimeDay": "98.73%",
+    "uptimeWeek": "96.70%",
+    "uptimeMonth": "98.04%",
+    "uptimeYear": "98.04%",
     "time": 1005,
     "timeDay": 1156,
     "timeWeek": 1113,
@@ -309,7 +309,7 @@
       "2026-12-20": 48,
       "2026-12-21": 36,
       "2026-12-23": 107,
-      "2026-12-24": 7
+      "2026-12-24": 1
     }
   },
   {
@@ -558,14 +558,14 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
     "status": "up",
-    "uptime": "98.51%",
-    "uptimeDay": "99.84%",
-    "uptimeWeek": "96.22%",
-    "uptimeMonth": "98.51%",
-    "uptimeYear": "98.51%",
+    "uptime": "98.52%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "96.24%",
+    "uptimeMonth": "98.52%",
+    "uptimeYear": "98.52%",
     "time": 1060,
     "timeDay": 1056,
-    "timeWeek": 1057,
+    "timeWeek": 1056,
     "timeMonth": 1060,
     "timeYear": 1060,
     "dailyMinutesDown": {
@@ -574,8 +574,7 @@
       "2026-12-20": 44,
       "2026-12-21": 77,
       "2026-12-22": 18,
-      "2026-12-23": 217,
-      "2026-12-24": 2
+      "2026-12-23": 217
     }
   }
 ]
