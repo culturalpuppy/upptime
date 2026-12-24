@@ -83,11 +83,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.webex.com.ico",
     "slug": "node-WX",
     "status": "up",
-    "uptime": "98.02%",
+    "uptime": "98.03%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.02%",
-    "uptimeYear": "98.02%",
+    "uptimeMonth": "98.03%",
+    "uptimeYear": "98.03%",
     "time": 155,
     "timeDay": 144,
     "timeWeek": 178,
@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-24": 946,
+      "2026-12-24": 948,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -556,15 +556,15 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "down",
+    "status": "up",
     "uptime": "98.50%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "96.23%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "96.22%",
     "uptimeMonth": "98.50%",
     "uptimeYear": "98.50%",
     "time": 1059,
-    "timeDay": 1045,
-    "timeWeek": 1055,
+    "timeDay": 1043,
+    "timeWeek": 1054,
     "timeMonth": 1059,
     "timeYear": 1059,
     "dailyMinutesDown": {
@@ -574,7 +574,7 @@
       "2026-12-21": 77,
       "2026-12-22": 18,
       "2026-12-23": 217,
-      "2026-12-24": 1
+      "2026-12-24": 2
     }
   }
 ]
