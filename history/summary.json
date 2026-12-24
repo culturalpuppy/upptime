@@ -42,14 +42,14 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "down",
-    "uptime": "99.31%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "98.96%",
-    "uptimeMonth": "99.31%",
-    "uptimeYear": "99.31%",
+    "status": "up",
+    "uptime": "99.30%",
+    "uptimeDay": "99.84%",
+    "uptimeWeek": "98.94%",
+    "uptimeMonth": "99.30%",
+    "uptimeYear": "99.30%",
     "time": 189,
-    "timeDay": 236,
+    "timeDay": 235,
     "timeWeek": 192,
     "timeMonth": 189,
     "timeYear": 189,
@@ -57,7 +57,7 @@
       "2026-12-06": 60,
       "2026-12-15": 15,
       "2026-12-22": 104,
-      "2026-12-24": 1
+      "2026-12-24": 2
     }
   },
   {
@@ -178,11 +178,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "54.03%",
+    "uptime": "54.02%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "54.03%",
-    "uptimeYear": "54.03%",
+    "uptimeMonth": "54.02%",
+    "uptimeYear": "54.02%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 0,
@@ -190,7 +190,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-24": 160,
+      "2026-12-24": 162,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -287,11 +287,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
     "status": "up",
-    "uptime": "97.94%",
-    "uptimeDay": "92.00%",
-    "uptimeWeek": "96.32%",
-    "uptimeMonth": "97.94%",
-    "uptimeYear": "97.94%",
+    "uptime": "97.96%",
+    "uptimeDay": "92.49%",
+    "uptimeWeek": "96.39%",
+    "uptimeMonth": "97.96%",
+    "uptimeYear": "97.96%",
     "time": 1001,
     "timeDay": 888,
     "timeWeek": 1132,
@@ -309,8 +309,7 @@
       "2026-12-19": 63,
       "2026-12-20": 48,
       "2026-12-21": 36,
-      "2026-12-23": 107,
-      "2026-12-24": 7
+      "2026-12-23": 107
     }
   },
   {
@@ -560,8 +559,8 @@
     "slug": "node-IMC",
     "status": "up",
     "uptime": "98.46%",
-    "uptimeDay": "93.66%",
-    "uptimeWeek": "96.22%",
+    "uptimeDay": "93.95%",
+    "uptimeWeek": "96.24%",
     "uptimeMonth": "98.46%",
     "uptimeYear": "98.46%",
     "time": 1059,
@@ -575,8 +574,7 @@
       "2026-12-20": 44,
       "2026-12-21": 77,
       "2026-12-22": 18,
-      "2026-12-23": 217,
-      "2026-12-24": 2
+      "2026-12-23": 217
     }
   }
 ]
