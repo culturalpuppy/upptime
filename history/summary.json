@@ -177,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "52.33%",
+    "uptime": "52.32%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "52.33%",
-    "uptimeYear": "52.33%",
+    "uptimeMonth": "52.32%",
+    "uptimeYear": "52.32%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 0,
@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-24": 1004,
+      "2026-12-24": 1006,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -285,15 +285,15 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
-    "uptime": "98.01%",
-    "uptimeDay": "98.39%",
-    "uptimeWeek": "96.33%",
-    "uptimeMonth": "98.01%",
-    "uptimeYear": "98.01%",
+    "status": "up",
+    "uptime": "98.00%",
+    "uptimeDay": "98.27%",
+    "uptimeWeek": "96.32%",
+    "uptimeMonth": "98.00%",
+    "uptimeYear": "98.00%",
     "time": 1008,
-    "timeDay": 1217,
-    "timeWeek": 1117,
+    "timeDay": 1208,
+    "timeWeek": 1115,
     "timeMonth": 1008,
     "timeYear": 1008,
     "dailyMinutesDown": {
@@ -309,7 +309,7 @@
       "2026-12-20": 48,
       "2026-12-21": 36,
       "2026-12-23": 107,
-      "2026-12-24": 6
+      "2026-12-24": 7
     }
   },
   {
@@ -557,15 +557,15 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "down",
-    "uptime": "98.51%",
-    "uptimeDay": "99.91%",
-    "uptimeWeek": "96.23%",
-    "uptimeMonth": "98.51%",
-    "uptimeYear": "98.51%",
+    "status": "up",
+    "uptime": "98.50%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "96.21%",
+    "uptimeMonth": "98.50%",
+    "uptimeYear": "98.50%",
     "time": 1059,
-    "timeDay": 1044,
-    "timeWeek": 1055,
+    "timeDay": 1046,
+    "timeWeek": 1056,
     "timeMonth": 1059,
     "timeYear": 1059,
     "dailyMinutesDown": {
@@ -575,7 +575,7 @@
       "2026-12-21": 77,
       "2026-12-22": 18,
       "2026-12-23": 217,
-      "2026-12-24": 1
+      "2026-12-24": 3
     }
   }
 ]
