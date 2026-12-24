@@ -43,11 +43,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
     "status": "up",
-    "uptime": "99.30%",
-    "uptimeDay": "99.71%",
-    "uptimeWeek": "98.93%",
-    "uptimeMonth": "99.30%",
-    "uptimeYear": "99.30%",
+    "uptime": "99.31%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.97%",
+    "uptimeMonth": "99.31%",
+    "uptimeYear": "99.31%",
     "time": 188,
     "timeDay": 206,
     "timeWeek": 190,
@@ -56,8 +56,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 60,
       "2026-12-15": 15,
-      "2026-12-22": 104,
-      "2026-12-24": 4
+      "2026-12-22": 104
     }
   },
   {
@@ -190,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-24": 341,
+      "2026-12-24": 343,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -360,11 +359,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-C3",
     "status": "up",
-    "uptime": "89.71%",
-    "uptimeDay": "74.02%",
+    "uptime": "89.72%",
+    "uptimeDay": "74.17%",
     "uptimeWeek": "88.40%",
-    "uptimeMonth": "89.71%",
-    "uptimeYear": "89.71%",
+    "uptimeMonth": "89.72%",
+    "uptimeYear": "89.72%",
     "time": 727,
     "timeDay": 713,
     "timeWeek": 713,
@@ -425,7 +424,7 @@
     "slug": "node-S1",
     "status": "up",
     "uptime": "87.86%",
-    "uptimeDay": "74.02%",
+    "uptimeDay": "74.17%",
     "uptimeWeek": "88.55%",
     "uptimeMonth": "87.86%",
     "uptimeYear": "87.86%",
@@ -557,10 +556,10 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "down",
+    "status": "up",
     "uptime": "98.47%",
-    "uptimeDay": "95.82%",
-    "uptimeWeek": "96.23%",
+    "uptimeDay": "95.75%",
+    "uptimeWeek": "96.22%",
     "uptimeMonth": "98.47%",
     "uptimeYear": "98.47%",
     "time": 1060,
@@ -575,7 +574,7 @@
       "2026-12-21": 77,
       "2026-12-22": 18,
       "2026-12-23": 217,
-      "2026-12-24": 1
+      "2026-12-24": 2
     }
   }
 ]
