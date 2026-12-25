@@ -43,11 +43,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
     "status": "up",
-    "uptime": "99.36%",
-    "uptimeDay": "99.71%",
-    "uptimeWeek": "98.93%",
-    "uptimeMonth": "99.36%",
-    "uptimeYear": "99.36%",
+    "uptime": "99.37%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "98.97%",
+    "uptimeMonth": "99.37%",
+    "uptimeYear": "99.37%",
     "time": 186,
     "timeDay": 153,
     "timeWeek": 185,
@@ -56,8 +56,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 60,
       "2026-12-15": 15,
-      "2026-12-22": 104,
-      "2026-12-25": 4
+      "2026-12-22": 104
     }
   },
   {
@@ -190,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-25": 1336,
+      "2026-12-25": 1338,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -365,7 +364,7 @@
     "status": "up",
     "uptime": "90.59%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "89.78%",
+    "uptimeWeek": "89.80%",
     "uptimeMonth": "90.59%",
     "uptimeYear": "90.59%",
     "time": 728,
@@ -429,7 +428,7 @@
     "status": "up",
     "uptime": "88.90%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "89.88%",
+    "uptimeWeek": "89.89%",
     "uptimeMonth": "88.90%",
     "uptimeYear": "88.90%",
     "time": 682,
