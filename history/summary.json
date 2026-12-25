@@ -50,7 +50,7 @@
     "uptimeYear": "99.36%",
     "time": 187,
     "timeDay": 157,
-    "timeWeek": 189,
+    "timeWeek": 188,
     "timeMonth": 187,
     "timeYear": 187,
     "dailyMinutesDown": {
@@ -177,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "49.89%",
+    "uptime": "49.87%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "49.89%",
-    "uptimeYear": "49.89%",
+    "uptimeMonth": "49.87%",
+    "uptimeYear": "49.87%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 0,
@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-25": 876,
+      "2026-12-25": 883,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -286,15 +286,15 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
+    "status": "up",
     "uptime": "98.05%",
-    "uptimeDay": "98.70%",
-    "uptimeWeek": "97.30%",
+    "uptimeDay": "98.62%",
+    "uptimeWeek": "97.28%",
     "uptimeMonth": "98.05%",
     "uptimeYear": "98.05%",
     "time": 989,
     "timeDay": 620,
-    "timeWeek": 1053,
+    "timeWeek": 1052,
     "timeMonth": 989,
     "timeYear": 989,
     "dailyMinutesDown": {
@@ -310,7 +310,7 @@
       "2026-12-20": 48,
       "2026-12-21": 36,
       "2026-12-23": 107,
-      "2026-12-25": 5,
+      "2026-12-25": 6,
       "2026-12-24": 13
     }
   },
@@ -559,10 +559,10 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "up",
+    "status": "down",
     "uptime": "98.58%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "96.24%",
+    "uptimeDay": "99.91%",
+    "uptimeWeek": "96.23%",
     "uptimeMonth": "98.58%",
     "uptimeYear": "98.58%",
     "time": 1060,
@@ -576,7 +576,8 @@
       "2026-12-20": 44,
       "2026-12-21": 77,
       "2026-12-22": 18,
-      "2026-12-23": 217
+      "2026-12-23": 217,
+      "2026-12-25": 1
     }
   }
 ]
