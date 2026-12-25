@@ -12,7 +12,7 @@
     "uptimeYear": "98.30%",
     "time": 4356,
     "timeDay": 3556,
-    "timeWeek": 5326,
+    "timeWeek": 5104,
     "timeMonth": 4356,
     "timeYear": 4356,
     "dailyMinutesDown": {
@@ -42,12 +42,12 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "down",
-    "uptime": "99.35%",
-    "uptimeDay": "99.95%",
-    "uptimeWeek": "98.96%",
-    "uptimeMonth": "99.35%",
-    "uptimeYear": "99.35%",
+    "status": "up",
+    "uptime": "99.34%",
+    "uptimeDay": "99.85%",
+    "uptimeWeek": "98.95%",
+    "uptimeMonth": "99.34%",
+    "uptimeYear": "99.34%",
     "time": 187,
     "timeDay": 172,
     "timeWeek": 189,
@@ -57,7 +57,7 @@
       "2026-12-06": 60,
       "2026-12-15": 15,
       "2026-12-22": 104,
-      "2026-12-25": 1
+      "2026-12-25": 2
     }
   },
   {
@@ -190,7 +190,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-25": 391,
+      "2026-12-25": 394,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
@@ -235,7 +235,7 @@
     "uptimeYear": "99.69%",
     "time": 392,
     "timeDay": 356,
-    "timeWeek": 359,
+    "timeWeek": 358,
     "timeMonth": 392,
     "timeYear": 392,
     "dailyMinutesDown": {
@@ -275,7 +275,7 @@
     "uptimeYear": "99.65%",
     "time": 365,
     "timeDay": 329,
-    "timeWeek": 336,
+    "timeWeek": 335,
     "timeMonth": 365,
     "timeYear": 365,
     "dailyMinutesDown": {
@@ -295,7 +295,7 @@
     "uptimeYear": "98.02%",
     "time": 997,
     "timeDay": 965,
-    "timeWeek": 1079,
+    "timeWeek": 1081,
     "timeMonth": 997,
     "timeYear": 997,
     "dailyMinutesDown": {
@@ -328,7 +328,7 @@
     "uptimeYear": "99.49%",
     "time": 1441,
     "timeDay": 1037,
-    "timeWeek": 1022,
+    "timeWeek": 1023,
     "timeMonth": 1441,
     "timeYear": 1441,
     "dailyMinutesDown": {
@@ -349,7 +349,7 @@
     "uptimeYear": "99.51%",
     "time": 658,
     "timeDay": 620,
-    "timeWeek": 640,
+    "timeWeek": 641,
     "timeMonth": 658,
     "timeYear": 658,
     "dailyMinutesDown": {
@@ -460,7 +460,7 @@
     "uptimeYear": "100.00%",
     "time": 1411,
     "timeDay": 1546,
-    "timeWeek": 1371,
+    "timeWeek": 1370,
     "timeMonth": 1411,
     "timeYear": 1411,
     "dailyMinutesDown": {}
@@ -514,7 +514,7 @@
     "uptimeYear": "100.00%",
     "time": 1389,
     "timeDay": 1495,
-    "timeWeek": 1405,
+    "timeWeek": 1406,
     "timeMonth": 1389,
     "timeYear": 1389,
     "dailyMinutesDown": {}
@@ -550,7 +550,7 @@
     "uptimeYear": "100.00%",
     "time": 1722,
     "timeDay": 1678,
-    "timeWeek": 1803,
+    "timeWeek": 1804,
     "timeMonth": 1722,
     "timeYear": 1722,
     "dailyMinutesDown": {}
