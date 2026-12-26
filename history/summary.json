@@ -83,11 +83,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.webex.com.ico",
     "slug": "node-WX",
     "status": "up",
-    "uptime": "98.19%",
+    "uptime": "98.20%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.19%",
-    "uptimeYear": "98.19%",
+    "uptimeMonth": "98.20%",
+    "uptimeYear": "98.20%",
     "time": 154,
     "timeDay": 131,
     "timeWeek": 174,
@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-26": 576,
+      "2026-12-26": 578,
       "2026-12-25": 1440,
       "2026-12-24": 1440,
       "2026-12-23": 1440,
@@ -287,15 +287,15 @@
     "url": "$TARGET_URL_7",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-J5",
-    "status": "down",
+    "status": "up",
     "uptime": "98.11%",
-    "uptimeDay": "99.60%",
-    "uptimeWeek": "97.42%",
+    "uptimeDay": "99.51%",
+    "uptimeWeek": "97.41%",
     "uptimeMonth": "98.11%",
     "uptimeYear": "98.11%",
     "time": 984,
-    "timeDay": 763,
-    "timeWeek": 1036,
+    "timeDay": 762,
+    "timeWeek": 1035,
     "timeMonth": 984,
     "timeYear": 984,
     "dailyMinutesDown": {
@@ -313,7 +313,7 @@
       "2026-12-23": 107,
       "2026-12-25": 4,
       "2026-12-24": 13,
-      "2026-12-26": 6
+      "2026-12-26": 7
     }
   },
   {
@@ -561,17 +561,17 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "down",
+    "status": "up",
     "uptime": "98.50%",
-    "uptimeDay": "97.30%",
-    "uptimeWeek": "95.85%",
+    "uptimeDay": "97.24%",
+    "uptimeWeek": "95.84%",
     "uptimeMonth": "98.50%",
     "uptimeYear": "98.50%",
-    "time": 1059,
-    "timeDay": 1050,
-    "timeWeek": 1054,
-    "timeMonth": 1059,
-    "timeYear": 1059,
+    "time": 1058,
+    "timeDay": 1047,
+    "timeWeek": 1053,
+    "timeMonth": 1058,
+    "timeYear": 1058,
     "dailyMinutesDown": {
       "2026-12-06": 18,
       "2026-12-19": 23,
@@ -580,7 +580,7 @@
       "2026-12-22": 18,
       "2026-12-23": 217,
       "2026-12-25": 37,
-      "2026-12-26": 1
+      "2026-12-26": 2
     }
   }
 ]
