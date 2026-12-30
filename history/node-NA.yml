@@ -1,7 +1,7 @@
 url: https://nasa.gov
-status: up
-code: 200
-responseTime: 215
-lastUpdated: 2026-12-30T21:31:16.335Z
+status: down
+code: 429
+responseTime: 66
+lastUpdated: 2026-12-30T21:35:29.317Z
 startTime: 2026-12-06T01:36:03.868Z
 generator: Upptime <https://github.com/upptime/upptime>
