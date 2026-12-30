@@ -177,11 +177,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "39.82%",
+    "uptime": "39.81%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "39.82%",
-    "uptimeYear": "39.82%",
+    "uptimeMonth": "39.81%",
+    "uptimeYear": "39.81%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 0,
@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-30": 790,
+      "2026-12-30": 802,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
       "2026-12-27": 1440,
@@ -299,7 +299,7 @@
     "uptimeYear": "98.40%",
     "time": 1013,
     "timeDay": 1111,
-    "timeWeek": 1043,
+    "timeWeek": 1044,
     "timeMonth": 1013,
     "timeYear": 1013,
     "dailyMinutesDown": {
@@ -565,10 +565,10 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "up",
+    "status": "down",
     "uptime": "98.54%",
-    "uptimeDay": "98.69%",
-    "uptimeWeek": "98.84%",
+    "uptimeDay": "98.76%",
+    "uptimeWeek": "98.85%",
     "uptimeMonth": "98.54%",
     "uptimeYear": "98.54%",
     "time": 1055,
@@ -587,7 +587,7 @@
       "2026-12-27": 15,
       "2026-12-28": 15,
       "2026-12-29": 46,
-      "2026-12-30": 3
+      "2026-12-30": 2
     }
   }
 ]
