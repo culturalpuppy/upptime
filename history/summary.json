@@ -42,12 +42,12 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "down",
-    "uptime": "99.51%",
-    "uptimeDay": "99.94%",
-    "uptimeWeek": "99.99%",
-    "uptimeMonth": "99.51%",
-    "uptimeYear": "99.51%",
+    "status": "up",
+    "uptime": "99.50%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.97%",
+    "uptimeMonth": "99.50%",
+    "uptimeYear": "99.50%",
     "time": 182,
     "timeDay": 184,
     "timeWeek": 166,
@@ -57,7 +57,7 @@
       "2026-12-06": 60,
       "2026-12-15": 15,
       "2026-12-22": 104,
-      "2026-12-31": 1
+      "2026-12-31": 3
     }
   },
   {
@@ -190,7 +190,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-31": 650,
+      "2026-12-31": 653,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -328,11 +328,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-C1",
     "status": "down",
-    "uptime": "97.77%",
-    "uptimeDay": "53.19%",
-    "uptimeWeek": "93.31%",
-    "uptimeMonth": "97.77%",
-    "uptimeYear": "97.77%",
+    "uptime": "97.76%",
+    "uptimeDay": "52.99%",
+    "uptimeWeek": "93.28%",
+    "uptimeMonth": "97.76%",
+    "uptimeYear": "97.76%",
     "time": 1341,
     "timeDay": 1031,
     "timeWeek": 1037,
@@ -341,7 +341,7 @@
     "dailyMinutesDown": {
       "2026-12-06": 86,
       "2026-12-12": 55,
-      "2026-12-31": 640,
+      "2026-12-31": 643,
       "2026-12-30": 34
     }
   },
@@ -572,11 +572,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
     "status": "up",
-    "uptime": "98.54%",
-    "uptimeDay": "98.67%",
-    "uptimeWeek": "98.68%",
-    "uptimeMonth": "98.54%",
-    "uptimeYear": "98.54%",
+    "uptime": "98.55%",
+    "uptimeDay": "98.88%",
+    "uptimeWeek": "98.71%",
+    "uptimeMonth": "98.55%",
+    "uptimeYear": "98.55%",
     "time": 1056,
     "timeDay": 1060,
     "timeWeek": 1048,
@@ -593,8 +593,7 @@
       "2026-12-27": 15,
       "2026-12-28": 15,
       "2026-12-29": 46,
-      "2026-12-30": 16,
-      "2026-12-31": 3
+      "2026-12-30": 16
     }
   }
 ]
