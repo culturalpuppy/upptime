@@ -12,7 +12,7 @@
     "uptimeYear": "98.73%",
     "time": 3918,
     "timeDay": 2723,
-    "timeWeek": 2917,
+    "timeWeek": 2736,
     "timeMonth": 3918,
     "timeYear": 3918,
     "dailyMinutesDown": {
@@ -42,14 +42,14 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "down",
+    "status": "up",
     "uptime": "99.51%",
-    "uptimeDay": "99.96%",
-    "uptimeWeek": "99.99%",
+    "uptimeDay": "99.80%",
+    "uptimeWeek": "99.97%",
     "uptimeMonth": "99.51%",
     "uptimeYear": "99.51%",
     "time": 182,
-    "timeDay": 192,
+    "timeDay": 195,
     "timeWeek": 167,
     "timeMonth": 182,
     "timeYear": 182,
@@ -57,7 +57,7 @@
       "2026-12-06": 60,
       "2026-12-15": 15,
       "2026-12-22": 104,
-      "2026-12-31": 1
+      "2026-12-31": 3
     }
   },
   {
@@ -111,7 +111,7 @@
     "uptimeYear": "100.00%",
     "time": 209,
     "timeDay": 178,
-    "timeWeek": 191,
+    "timeWeek": 192,
     "timeMonth": 209,
     "timeYear": 209,
     "dailyMinutesDown": {}
@@ -167,7 +167,7 @@
     "uptimeYear": "100.00%",
     "time": 530,
     "timeDay": 512,
-    "timeWeek": 504,
+    "timeWeek": 503,
     "timeMonth": 530,
     "timeYear": 530,
     "dailyMinutesDown": {}
@@ -190,7 +190,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2026-12-31": 992,
+      "2026-12-31": 994,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
       "2026-12-28": 1440,
@@ -301,7 +301,7 @@
     "uptimeYear": "98.47%",
     "time": 1007,
     "timeDay": 903,
-    "timeWeek": 1006,
+    "timeWeek": 1005,
     "timeMonth": 1007,
     "timeYear": 1007,
     "dailyMinutesDown": {
@@ -335,7 +335,7 @@
     "uptimeYear": "97.41%",
     "time": 1336,
     "timeDay": 977,
-    "timeWeek": 1026,
+    "timeWeek": 1025,
     "timeMonth": 1336,
     "timeYear": 1336,
     "dailyMinutesDown": {
@@ -407,7 +407,7 @@
     "uptimeYear": "100.00%",
     "time": 1191,
     "timeDay": 1203,
-    "timeWeek": 1231,
+    "timeWeek": 1230,
     "timeMonth": 1191,
     "timeYear": 1191,
     "dailyMinutesDown": {}
