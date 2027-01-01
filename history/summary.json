@@ -189,7 +189,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2027-01-01": 1137,
+      "2027-01-01": 1139,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -571,14 +571,14 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "down",
+    "status": "up",
     "uptime": "98.62%",
-    "uptimeDay": "99.88%",
+    "uptimeDay": "99.82%",
     "uptimeWeek": "99.06%",
     "uptimeMonth": "98.62%",
     "uptimeYear": "98.62%",
     "time": 1056,
-    "timeDay": 1036,
+    "timeDay": 1037,
     "timeWeek": 1049,
     "timeMonth": 1056,
     "timeYear": 1056,
@@ -594,7 +594,7 @@
       "2026-12-28": 15,
       "2026-12-29": 46,
       "2026-12-30": 16,
-      "2027-01-01": 2
+      "2027-01-01": 3
     }
   }
 ]
