@@ -42,21 +42,22 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "up",
+    "status": "down",
     "uptime": "99.52%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "99.99%",
     "uptimeMonth": "99.52%",
     "uptimeYear": "99.52%",
     "time": 183,
-    "timeDay": 223,
+    "timeDay": 220,
     "timeWeek": 171,
     "timeMonth": 183,
     "timeYear": 183,
     "dailyMinutesDown": {
       "2026-12-06": 60,
       "2026-12-15": 15,
-      "2026-12-22": 104
+      "2026-12-22": 104,
+      "2027-01-01": 1
     }
   },
   {
@@ -177,11 +178,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-A2",
     "status": "down",
-    "uptime": "37.30%",
+    "uptime": "37.29%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
-    "uptimeMonth": "37.30%",
-    "uptimeYear": "37.30%",
+    "uptimeMonth": "37.29%",
+    "uptimeYear": "37.29%",
     "time": 1362,
     "timeDay": 0,
     "timeWeek": 0,
@@ -189,7 +190,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2027-01-01": 296,
+      "2027-01-01": 299,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
       "2026-12-29": 1440,
@@ -329,7 +330,7 @@
     "slug": "node-C1",
     "status": "up",
     "uptime": "97.46%",
-    "uptimeDay": "65.70%",
+    "uptimeDay": "65.88%",
     "uptimeWeek": "91.92%",
     "uptimeMonth": "97.46%",
     "uptimeYear": "97.46%",
@@ -571,14 +572,14 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "down",
+    "status": "up",
     "uptime": "98.59%",
-    "uptimeDay": "99.89%",
-    "uptimeWeek": "98.69%",
+    "uptimeDay": "99.82%",
+    "uptimeWeek": "98.68%",
     "uptimeMonth": "98.59%",
     "uptimeYear": "98.59%",
     "time": 1056,
-    "timeDay": 1064,
+    "timeDay": 1066,
     "timeWeek": 1050,
     "timeMonth": 1056,
     "timeYear": 1056,
@@ -594,7 +595,7 @@
       "2026-12-28": 15,
       "2026-12-29": 46,
       "2026-12-30": 16,
-      "2027-01-01": 2
+      "2027-01-01": 3
     }
   }
 ]
