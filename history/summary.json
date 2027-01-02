@@ -43,11 +43,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
     "status": "up",
-    "uptime": "99.49%",
-    "uptimeDay": "98.48%",
-    "uptimeWeek": "99.78%",
-    "uptimeMonth": "99.49%",
-    "uptimeYear": "99.49%",
+    "uptime": "99.50%",
+    "uptimeDay": "98.83%",
+    "uptimeWeek": "99.83%",
+    "uptimeMonth": "99.50%",
+    "uptimeYear": "99.50%",
     "time": 181,
     "timeDay": 148,
     "timeWeek": 173,
@@ -57,7 +57,7 @@
       "2026-12-06": 60,
       "2026-12-15": 15,
       "2026-12-22": 104,
-      "2027-01-02": 22
+      "2027-01-02": 17
     }
   },
   {
@@ -190,7 +190,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2027-01-02": 725,
+      "2027-01-02": 728,
       "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
@@ -330,11 +330,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-C1",
     "status": "down",
-    "uptime": "96.82%",
-    "uptimeDay": "79.01%",
-    "uptimeWeek": "88.92%",
-    "uptimeMonth": "96.82%",
-    "uptimeYear": "96.82%",
+    "uptime": "96.81%",
+    "uptimeDay": "78.81%",
+    "uptimeWeek": "88.89%",
+    "uptimeMonth": "96.81%",
+    "uptimeYear": "96.81%",
     "time": 1350,
     "timeDay": 1883,
     "timeWeek": 1161,
@@ -345,7 +345,7 @@
       "2026-12-12": 55,
       "2026-12-31": 781,
       "2026-12-30": 34,
-      "2027-01-02": 302
+      "2027-01-02": 305
     }
   },
   {
@@ -577,15 +577,15 @@
     "url": "$TARGET_URL_14",
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
-    "status": "down",
-    "uptime": "98.66%",
-    "uptimeDay": "99.86%",
-    "uptimeWeek": "99.06%",
-    "uptimeMonth": "98.66%",
-    "uptimeYear": "98.66%",
+    "status": "up",
+    "uptime": "98.65%",
+    "uptimeDay": "99.79%",
+    "uptimeWeek": "99.05%",
+    "uptimeMonth": "98.65%",
+    "uptimeYear": "98.65%",
     "time": 1056,
-    "timeDay": 1037,
-    "timeWeek": 1049,
+    "timeDay": 1041,
+    "timeWeek": 1050,
     "timeMonth": 1056,
     "timeYear": 1056,
     "dailyMinutesDown": {
@@ -600,7 +600,7 @@
       "2026-12-28": 15,
       "2026-12-29": 46,
       "2026-12-30": 16,
-      "2027-01-02": 2
+      "2027-01-02": 3
     }
   }
 ]
