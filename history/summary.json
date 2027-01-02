@@ -42,10 +42,10 @@
     "url": "https://nasa.gov",
     "icon": "https://icons.duckduckgo.com/ip3/nasa.gov.ico",
     "slug": "node-NA",
-    "status": "down",
+    "status": "up",
     "uptime": "99.50%",
-    "uptimeDay": "98.77%",
-    "uptimeWeek": "99.82%",
+    "uptimeDay": "98.61%",
+    "uptimeWeek": "99.80%",
     "uptimeMonth": "99.50%",
     "uptimeYear": "99.50%",
     "time": 181,
@@ -57,7 +57,7 @@
       "2026-12-06": 60,
       "2026-12-15": 15,
       "2026-12-22": 104,
-      "2027-01-02": 18
+      "2027-01-02": 20
     }
   },
   {
@@ -190,7 +190,7 @@
     "timeYear": 1362,
     "dailyMinutesDown": {
       "2026-12-06": 657,
-      "2027-01-02": 855,
+      "2027-01-02": 858,
       "2027-01-01": 1440,
       "2026-12-31": 1440,
       "2026-12-30": 1440,
@@ -330,11 +330,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-C1",
     "status": "down",
-    "uptime": "96.50%",
-    "uptimeDay": "70.01%",
-    "uptimeWeek": "87.64%",
-    "uptimeMonth": "96.50%",
-    "uptimeYear": "96.50%",
+    "uptime": "96.49%",
+    "uptimeDay": "69.79%",
+    "uptimeWeek": "87.60%",
+    "uptimeMonth": "96.49%",
+    "uptimeYear": "96.49%",
     "time": 1347,
     "timeDay": 1833,
     "timeWeek": 1151,
@@ -345,7 +345,7 @@
       "2026-12-12": 55,
       "2026-12-31": 781,
       "2026-12-30": 34,
-      "2027-01-02": 432
+      "2027-01-02": 435
     }
   },
   {
@@ -578,11 +578,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/null.ico",
     "slug": "node-IMC",
     "status": "up",
-    "uptime": "98.65%",
-    "uptimeDay": "99.48%",
-    "uptimeWeek": "99.01%",
-    "uptimeMonth": "98.65%",
-    "uptimeYear": "98.65%",
+    "uptime": "98.67%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "99.08%",
+    "uptimeMonth": "98.67%",
+    "uptimeYear": "98.67%",
     "time": 1056,
     "timeDay": 1046,
     "timeWeek": 1048,
@@ -599,8 +599,7 @@
       "2026-12-27": 15,
       "2026-12-28": 15,
       "2026-12-29": 46,
-      "2026-12-30": 16,
-      "2027-01-02": 7
+      "2026-12-30": 16
     }
   }
 ]
